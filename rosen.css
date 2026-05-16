@@ -1,0 +1,71 @@
+@import url('https://fontlibrary.org//face/bebas-neue');
+body {
+    font-family: BebasNeueRegular, sans-serif;
+    font-weight: bold;
+}
+h1{
+    color: white;
+    background-color: rgb(140, 77, 156) ;
+    text-align: center;
+    aspect-ratio: 8 / 1; /* Esta prpriedade molda o tamanho da caixa de um elemento*/
+    border-radius: 18px; /*Arredonda as bordas de uma caixa*/
+    margin-bottom: 0px;
+}
+.centro {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.titulo_mestre {
+    font-size: 100px;
+}
+.titulo{
+    font-size: 60px;
+    background-color:rgb(140, 77, 156);
+    aspect-ratio: 2 / 1; /* Esta prpriedade molda o tamanho da caixa de um elemento*/
+    border-radius: 18px; /*Arredonda as bordas de uma caixa*/
+}
+.paragrafo{
+    font-size: 28px;
+    margin-left: 6px;
+    margin-right: 6px;
+}
+
+.container {
+    display: flex;               /* Ativa o flexbox */
+    gap: 20px;                  /* Espaçamento entre colunas */
+    flex-wrap: wrap;            /* Permite quebra para linhas menores */
+    justify-content: center;    /* Centraliza as colunas horizontalmente */
+    padding: 20px;   /* Espaçamento interno opcional */
+}
+
+.coluna {
+    flex: 1 1 300px;            /* Cresce, encolhe, base mínima 300px */            
+    padding: 15px;              /* Espaçamento interno */
+    box-sizing: border-box;     /* Inclui padding na largura total */      
+    min-width: 250px;   /* Largura mínima para responsividade */
+    align-items: center; 
+}       
+.caixa_coluna{
+    color: rgb(0, 0, 0);
+    background-color: rgb(255, 255, 255) ;
+    text-align: center;
+    aspect-ratio: 8 / 1; /* Esta prpriedade molda o tamanho da caixa de um elemento*/
+    border-radius: 18px; /*Arredonda as bordas de uma caixa*/
+    margin-bottom: 20px;
+}
+figure {
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+img {
+    max-width: 100%;
+    width: 400px;   /* largura fixa */
+    height: 400px;  /* altura fixa */
+    object-fit: cover;
+    display: block;
+    border-radius: 8px;
+    margin: 0 auto;
+}
